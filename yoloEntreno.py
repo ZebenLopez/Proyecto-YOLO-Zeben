@@ -14,15 +14,15 @@ def main():
 
     # 1) Entrenar con el data.yaml descargado
     # model.train(data="data.yaml", epochs=numEpochs, imgsz=640, batch=-1)
-    model.train(data="data.yaml", epochs=numEpochs, imgsz=640, batch=16, device=0, workers=0)
 
-    # 2) Probar con las fotos de test
-    results = model.predict(source="test/images", conf=0.25, show=True, save=True)
-
-    # img = cv2.resize(results[0].plot(), (640, 640))
-    # cv2.imshow("Prediccion YOLO", img)
-    # cv2.waitKey(0)
-    # cv2.destroyAllWindows()
+    model.train(
+    data="data.yaml",    # Archivo de configuración con las rutas de train/valid, número de clases (nc) y sus nombres
+    epochs=numEpochs,    # Número de pasadas completas que hará la red por todo el dataset para ajustar sus pesos
+    imgsz=640,           # Redimensiona todas las imágenes de entrada a un cuadrado de 640x640 píxeles antes de procesarlas
+    batch=16,            # Cantidad de imágenes procesadas a la vez en la memoria VRAM de la GPU antes de actualizar los pesos
+    device=0,            # Fuerza el uso de la primera tarjeta gráfica dedicada (CUDA:0 / RTX 4060) en lugar de la CPU
+    workers=0            # Desactiva los subprocesos paralelos al cargar imágenes para evitar bloqueos de memoria en Windows
+)
 
 if __name__ == "__main__":
     main()
