@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 3
+names: ['Bazoka', 'Gun', 'SubmachineGuns']
+
+roboflow:
+  workspace: umm-al-qura-university-r07mc
+  project: gun-detection-qtiyj
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/umm-al-qura-university-r07mc/gun-detection-qtiyj/dataset/1

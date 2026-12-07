@@ -1,0 +1,3 @@
+Sube una imagen de prueba,Selecciona el modelo entrenado (.pt),Confianza mínima,Resultado de la detección,Detecciones encontradas,timestamp
+,,0.1,,,2026-12-07 14:49:02.924350
+.gradio\flagged\Sube una imagen de prueba\a2c6a453702520522266\3ea914868d294be0494a7a68b0a2c774_jpg.rf.1f99bd51c4058b656268f6f1260ac8f9.jpg,,0.25,,,2026-12-07 14:49:56.611375
